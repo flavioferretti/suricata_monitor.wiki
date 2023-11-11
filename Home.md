@@ -7,4 +7,5 @@
 
 ![Screenshot 2023-11-11 at 14-35-39 Suricata events](https://github.com/flavioferretti/suricata_monitor/assets/55232536/838fbf5c-747a-4e5b-b4c6-046e5f2b631e)
 
-![Screenshot 2023-11-11 at 14-35-59 Suricata stats](https://github.com/flavioferretti/suricata_monitor/assets/55232536/2423abad-8dbf-4f1b-a560-0b5ff286a500)
+![image](https://github.com/flavioferretti/suricata_monitor/assets/55232536/2c6df191-d1db-46a0-beed-f4261ab8d17a)
+
