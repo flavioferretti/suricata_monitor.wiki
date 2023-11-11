@@ -9,7 +9,9 @@
 
 ![Screenshot 2023-11-11 at 14-35-39 Suricata events](https://github.com/flavioferretti/suricata_monitor/assets/55232536/838fbf5c-747a-4e5b-b4c6-046e5f2b631e)
 
-![image](https://github.com/flavioferretti/suricata_monitor/assets/55232536/a979d091-5131-4a02-87a4-f412abea5330)
+![Screenshot 2023-11-11 at 14-42-39 Home - flvbox org](https://github.com/flavioferretti/suricata_monitor/assets/55232536/78271a2f-0466-48cf-b1ae-c437357a6ca3)
+
+
 
 
 
